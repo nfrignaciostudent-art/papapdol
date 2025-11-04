@@ -1,0 +1,194 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+  background-color: #f0f2f5; /* Facebook-like light gray */
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #1c1e21;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh; /* Full viewport height */
+  padding-top: 40px; /* spacing from top like FB */
+}
+
+/* Container to center content and limit width */
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* ===== HEADER ===== */
+h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #1c1e21;
+}
+
+/* ===== FORM ===== */
+.form {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+  transition: box-shadow 0.2s, transform 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.form input,
+.form textarea {
+  background-color: #f0f2f5;
+  color: #1c1e21;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 15px;
+  font-size: 14px;
+  width: 100%;
+  margin: 8px 0;
+  outline: none;
+  box-sizing: border-box;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #65676b;
+}
+
+.form input:focus,
+.form textarea:focus {
+  background-color: #fff;
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+.form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.form button {
+  width: 100%;
+  background-color: #1877f2;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+.form button:hover {
+  background-color: #165ec9;
+  transform: scale(1.02);
+}
+
+/* ===== FEED ===== */
+.feed {
+  margin-top: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.card .author {
+  font-weight: 600;
+  color: #050505;
+  margin-bottom: 6px;
+}
+
+.card .content {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  white-space: pre-wrap; /* preserves line breaks */
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: transform 0.2s;
+  display: block;
+}
+
+.card img:hover {
+  transform: scale(1.01);
+}
+
+.card .timestamp {
+  font-size: 12px;
+  color: #65676b;
+  margin-bottom: 10px;
+}
+
+/* ===== COMMENTS SECTION ===== */
+.card .comments {
+  margin-top: 12px;
+  border-top: 1px solid #dddfe2;
+  padding-top: 12px;
+}
+
+.card .comment {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.card .comment .comment-author {
+  font-weight: 600;
+  font-size: 13px;
+  margin-right: 8px;
+  color: #050505;
+}
+
+.card .comment .comment-text {
+  font-size: 13px;
+  color: #1c1e21;
+  line-height: 1.3;
+  white-space: pre-wrap;
+}
+
+.card .comment:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 640px) {
+  .app {
+    max-width: 95%;
+    padding: 15px;
+  }
+}
